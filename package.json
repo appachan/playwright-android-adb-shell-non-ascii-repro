@@ -1,5 +1,5 @@
 {
-  "name": "playwright-android-non-ascii-repro",
+  "name": "playwright-android-adb-shell-non-ascii-repro",
   "private": true,
   "scripts": {
     "repro": "node repro.js"
