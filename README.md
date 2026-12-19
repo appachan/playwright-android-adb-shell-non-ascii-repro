@@ -1,4 +1,4 @@
-# playwright-android-non-ascii-repro
+# playwright-android-adb-shell-non-ascii-repro
 
 Requires an Android device or emulator connected through adb (`adb devices` lists it).
 
